@@ -1,0 +1,14 @@
+{
+  "wiki_small": {
+    "tokens": 532319,
+    "vocab_size": 8192
+  },
+  "wiki_large": {
+    "tokens": 1570483,
+    "vocab_size": 8192
+  },
+  "mixed_large": {
+    "tokens": 1672868,
+    "vocab_size": 8192
+  }
+}

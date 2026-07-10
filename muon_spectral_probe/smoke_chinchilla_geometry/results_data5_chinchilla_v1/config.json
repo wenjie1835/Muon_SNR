@@ -1,0 +1,17 @@
+{
+  "root": "muon_spectral_probe/smoke_chinchilla_geometry",
+  "mode": "data5",
+  "vocab_size": 8192,
+  "seeds": "1",
+  "target_d_per_n": 0.02,
+  "block_size": 128,
+  "adam_lr": 0.0003,
+  "muon_lr": 0.01,
+  "fallback_adam_lr": 0.0003,
+  "weight_decay": 0.1,
+  "dropout": 0.0,
+  "log_every": 1,
+  "eval_batches": 1,
+  "data_metric_chunks": 16,
+  "intervention_seed": 123
+}

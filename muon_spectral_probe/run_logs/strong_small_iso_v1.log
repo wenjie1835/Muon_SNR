@@ -1,0 +1,37 @@
+nohup: ignoring input
+
+
+
+{"case": "small_iso", "dataset": "wiki_small_flat_unigram_a025", "alpha": 0.25, "device": "cuda", "steps": 1411, "n_params": 1155712}
+Computing data metrics for wiki_small_flat_unigram_a025
+RUN dataset=wiki_small_flat_unigram_a025 size=small1 opt=adamw seed=1 steps=1411
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 0, "val_loss": 9.023471069335937, "activation_erank_norm": 0.5649623274803162, "activation_slope": -1.9111078977584839}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 500, "val_loss": 8.97364387512207, "activation_erank_norm": 0.5877043008804321, "activation_slope": -2.1029202938079834}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 1000, "val_loss": 9.097861862182617, "activation_erank_norm": 0.7069393396377563, "activation_slope": -1.791921854019165}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 1411, "val_loss": 9.22920265197754, "activation_erank_norm": 0.7760575413703918, "activation_slope": -1.5476080179214478}
+RUN dataset=wiki_small_flat_unigram_a025 size=small1 opt=muon seed=1 steps=1411
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 0, "val_loss": 9.023471069335937, "activation_erank_norm": 0.5649623274803162, "activation_slope": -1.9111078977584839}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 500, "val_loss": 8.975036239624023, "activation_erank_norm": 0.518276035785675, "activation_slope": -1.9900492429733276}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 1000, "val_loss": 9.112804412841797, "activation_erank_norm": 0.6220018267631531, "activation_slope": -1.7580493688583374}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 1411, "val_loss": 9.259573364257813, "activation_erank_norm": 0.6922056078910828, "activation_slope": -1.5766812562942505}
+RUN dataset=wiki_small_flat_unigram_a025 size=small1 opt=adamw seed=2 steps=1411
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 0, "val_loss": 9.024506378173829, "activation_erank_norm": 0.5498838424682617, "activation_slope": -1.9516820907592773}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 500, "val_loss": 8.974557876586914, "activation_erank_norm": 0.5947774648666382, "activation_slope": -2.0926759243011475}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 1000, "val_loss": 9.095424270629882, "activation_erank_norm": 0.7144721746444702, "activation_slope": -1.7969913482666016}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 1411, "val_loss": 9.233526992797852, "activation_erank_norm": 0.7805070281028748, "activation_slope": -1.5688074827194214}
+RUN dataset=wiki_small_flat_unigram_a025 size=small1 opt=muon seed=2 steps=1411
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 0, "val_loss": 9.024506378173829, "activation_erank_norm": 0.5498838424682617, "activation_slope": -1.9516820907592773}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 500, "val_loss": 8.973699951171875, "activation_erank_norm": 0.5295892953872681, "activation_slope": -1.9648414850234985}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 1000, "val_loss": 9.111203384399413, "activation_erank_norm": 0.6248382329940796, "activation_slope": -1.7480316162109375}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 1411, "val_loss": 9.257741165161132, "activation_erank_norm": 0.6931055784225464, "activation_slope": -1.5655635595321655}
+RUN dataset=wiki_small_flat_unigram_a025 size=small1 opt=adamw seed=3 steps=1411
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 0, "val_loss": 9.024658966064454, "activation_erank_norm": 0.5556472539901733, "activation_slope": -1.940453290939331}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 500, "val_loss": 8.972204971313477, "activation_erank_norm": 0.6011234521865845, "activation_slope": -2.0813589096069336}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 1000, "val_loss": 9.090842819213867, "activation_erank_norm": 0.7105575799942017, "activation_slope": -1.802361011505127}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 1411, "val_loss": 9.228486251831054, "activation_erank_norm": 0.7729129195213318, "activation_slope": -1.5683658123016357}
+RUN dataset=wiki_small_flat_unigram_a025 size=small1 opt=muon seed=3 steps=1411
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 0, "val_loss": 9.024658966064454, "activation_erank_norm": 0.5556472539901733, "activation_slope": -1.940453290939331}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 500, "val_loss": 8.970410537719726, "activation_erank_norm": 0.5307623147964478, "activation_slope": -1.9621639251708984}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 1000, "val_loss": 9.103363800048829, "activation_erank_norm": 0.6262938976287842, "activation_slope": -1.7521603107452393}
+{"dataset": "wiki_small_flat_unigram_a025", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 1411, "val_loss": 9.247991561889648, "activation_erank_norm": 0.6972110867500305, "activation_slope": -1.5587983131408691}
+WROTE /workspace/isotropy_rawdata/muon_spectral_probe/results_geometry_strong_small_iso_v1

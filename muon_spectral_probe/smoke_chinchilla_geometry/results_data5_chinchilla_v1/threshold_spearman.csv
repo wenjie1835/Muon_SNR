@@ -1,0 +1,14 @@
+predictor,spearman_rho,p_value
+init_activation_top10_energy,0.6,0.28475697986529386
+adam_final_weight_svd_entropy,0.39999999999999997,0.5046315754686912
+adam_final_activation_slope,0.3,0.623837664781073
+init_activation_erank_norm,-0.09999999999999999,0.8728885715695384
+init_activation_svd_entropy,-0.09999999999999999,0.8728885715695384
+adam_final_activation_top10_energy,-0.09999999999999999,0.8728885715695384
+adam_final_activation_svd_entropy,-0.3,0.623837664781073
+init_data_slope,-0.3,0.623837664781073
+adam_final_activation_erank_norm,-0.3,0.623837664781073
+init_activation_slope,-0.3,0.623837664781073
+adam_final_grad_svd_entropy,-0.3,0.623837664781073
+init_data_svd_entropy,-0.8999999999999998,0.03738607346849874
+init_data_erank_norm,-0.8999999999999998,0.03738607346849874

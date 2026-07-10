@@ -1,0 +1,49 @@
+experiment_group,condition,condition_label,dataset,model_size,source_dir,seed,target_adamw_final_loss,adamw_tokens_to_target,muon_tokens_to_target_or_budget,adamw_reached,muon_reached,token_efficiency_ratio_adamw_over_muon,ratio_upper_bound_if_muon_unreached,status
+A_data_scale,data_128k,128k,data_128k,small1,results_data5_chinchilla_v1,1,7.267577075958252,5741961.330959125,6145384.19925896,True,True,0.93435351554611,,exact
+A_data_scale,data_128k,128k,data_128k,small1,results_data5_chinchilla_v1,2,7.263838863372802,5747286.928959041,6091752.191764777,True,True,0.9434538287241221,,exact
+A_data_scale,data_128k,128k,data_128k,small1,results_data5_chinchilla_v1,3,7.3918657302856445,5292858.440896726,5626856.520616847,True,True,0.9406421545499962,,exact
+A_data_scale,data_1m,1M,data_1m,small1,results_data5_chinchilla_v1,1,5.877816772460937,23117824.0,19814010.422824632,True,True,1.1667412859220847,,exact
+A_data_scale,data_1m,1M,data_1m,small1,results_data5_chinchilla_v1,2,5.831509971618653,23117824.0,20549182.062667694,True,True,1.1249997167526602,,exact
+A_data_scale,data_1m,1M,data_1m,small1,results_data5_chinchilla_v1,3,5.838425064086914,23117824.0,20458249.93843909,True,True,1.1300000767203369,,exact
+A_data_scale,data_256k,256k,data_256k,small1,results_data5_chinchilla_v1,1,6.132589530944824,13810017.62885252,23117824.0,True,False,,0.5973753251539816,muon_not_reached
+A_data_scale,data_256k,256k,data_256k,small1,results_data5_chinchilla_v1,2,6.084412002563477,15853268.598875247,23117824.0,True,False,,0.6857595506772284,muon_not_reached
+A_data_scale,data_256k,256k,data_256k,small1,results_data5_chinchilla_v1,3,6.059773635864258,15670215.454698369,23117824.0,True,False,,0.6778412818913393,muon_not_reached
+A_data_scale,data_512k,512k,data_512k,small1,results_data5_chinchilla_v1,1,6.159910583496094,23117824.0,23117824.0,True,False,,1.0,muon_not_reached
+A_data_scale,data_512k,512k,data_512k,small1,results_data5_chinchilla_v1,2,6.1751219749450685,23117824.0,23117824.0,True,False,,1.0,muon_not_reached
+A_data_scale,data_512k,512k,data_512k,small1,results_data5_chinchilla_v1,3,6.121493244171143,23117824.0,23117824.0,True,False,,1.0,muon_not_reached
+A_data_scale,data_full,full,data_full,small1,results_data5_chinchilla_v1,1,5.816090488433838,23117824.0,19621089.828128457,True,True,1.1782130453762403,,exact
+A_data_scale,data_full,full,data_full,small1,results_data5_chinchilla_v1,2,5.804643344879151,23117824.0,20421102.705226984,True,True,1.1320556158841883,,exact
+A_data_scale,data_full,full,data_full,small1,results_data5_chinchilla_v1,3,5.76657190322876,23117824.0,19411723.163069993,True,True,1.1909207547313838,,exact
+B_model_scale,medium1,medium1,mixed_large,medium1,results_model5_chinchilla_v1,1,5.450495052337646,24526072.054536223,17300098.12976369,True,True,1.4176839848290061,,exact
+B_model_scale,medium1,medium1,mixed_large,medium1,results_model5_chinchilla_v1,2,5.4618754386901855,26875809.945937734,19081844.16921956,True,True,1.408449293873305,,exact
+B_model_scale,medium1,medium1,mixed_large,medium1,results_model5_chinchilla_v1,3,5.429776763916015,23045559.443612505,15956639.129498947,True,True,1.4442614924472605,,exact
+B_model_scale,medium2,medium2,mixed_large,medium2,results_model5_chinchilla_v1,1,7.76614990234375,2508937.9113809103,2366923.8131516865,True,True,1.0599994378526805,,exact
+B_model_scale,medium2,medium2,mixed_large,medium2,results_model5_chinchilla_v1,2,7.8705850601196286,2268107.334295683,2141991.748801806,True,True,1.0588777176963562,,exact
+B_model_scale,medium2,medium2,mixed_large,medium2,results_model5_chinchilla_v1,3,7.766935157775879,2507602.7717962344,2370204.4771858794,True,True,1.0579689625654098,,exact
+B_model_scale,small1,small1,mixed_large,small1,results_model5_chinchilla_v1,1,5.816090488433838,23117824.0,19621089.828128457,True,True,1.1782130453762403,,exact
+B_model_scale,small1,small1,mixed_large,small1,results_model5_chinchilla_v1,2,5.804643344879151,23117824.0,20421102.705226984,True,True,1.1320556158841883,,exact
+B_model_scale,small1,small1,mixed_large,small1,results_model5_chinchilla_v1,3,5.76657190322876,23117824.0,19411723.163069993,True,True,1.1909207547313838,,exact
+B_model_scale,small2,small2,mixed_large,small2,results_model5_chinchilla_v1,1,5.457503986358643,38371328.0,24749154.705114603,True,True,1.5504096385186954,,exact
+B_model_scale,small2,small2,mixed_large,small2,results_model5_chinchilla_v1,2,5.442999649047851,38371328.0,29726374.46536381,True,True,1.29081762206518,,exact
+B_model_scale,small2,small2,mixed_large,small2,results_model5_chinchilla_v1,3,5.416436767578125,38371328.0,23591048.047328625,True,True,1.6265207006920173,,exact
+B_model_scale,xsmall,xsmall,mixed_large,xsmall,results_model5_chinchilla_v1,1,6.131822109222412,16973824.0,15465394.49355258,True,True,1.0975357923831994,,exact
+B_model_scale,xsmall,xsmall,mixed_large,xsmall,results_model5_chinchilla_v1,2,6.119787979125976,16973824.0,15964788.41270857,True,True,1.063203818378714,,exact
+B_model_scale,xsmall,xsmall,mixed_large,xsmall,results_model5_chinchilla_v1,3,6.118227005004883,16020405.7889049,15017639.39566075,True,True,1.0667725710296314,,exact
+C_geometry,large_anisotropic_pc1,large PC1-biased,mixed_large_anisotropic_pc1,medium2,results_geometry_intervention_v1,1,0.4667361378669739,73277230.16044459,116600832.0,True,False,,0.6284451740485402,muon_not_reached
+C_geometry,large_anisotropic_pc1,large PC1-biased,mixed_large_anisotropic_pc1,medium2,results_geometry_intervention_v1,2,0.4687981486320495,81849662.80421741,116600832.0,True,False,,0.7019646549710504,muon_not_reached
+C_geometry,large_anisotropic_pc1,large PC1-biased,mixed_large_anisotropic_pc1,medium2,results_geometry_intervention_v1,3,0.3999220550060272,116600832.0,116600832.0,True,False,,1.0,muon_not_reached
+C_geometry,large_original,large original,mixed_large_original,medium2,results_geometry_intervention_v1,1,7.76614990234375,2508937.9113809103,2366923.8131516865,True,True,1.0599994378526805,,exact
+C_geometry,large_original,large original,mixed_large_original,medium2,results_geometry_intervention_v1,2,7.8705850601196286,2268107.334295683,2141991.748801806,True,True,1.0588777176963562,,exact
+C_geometry,large_original,large original,mixed_large_original,medium2,results_geometry_intervention_v1,3,7.766935157775879,2507602.7717962344,2370204.4771858794,True,True,1.0579689625654098,,exact
+C_geometry,large_sharp_unigram_alpha2.0,large unigram-sharp,mixed_large_sharp_unigram_a2,medium2,results_geometry_strong_large_aniso_v1,1,3.316503477096558,5736767.816634272,5737148.185389617,True,True,0.9999337007267279,,exact
+C_geometry,large_sharp_unigram_alpha2.0,large unigram-sharp,mixed_large_sharp_unigram_a2,medium2,results_geometry_strong_large_aniso_v1,2,3.323458623886109,5728364.206226236,5728486.368661512,True,True,0.9999786745699625,,exact
+C_geometry,large_sharp_unigram_alpha2.0,large unigram-sharp,mixed_large_sharp_unigram_a2,medium2,results_geometry_strong_large_aniso_v1,3,3.377496671676636,5671859.561210284,5671801.612003549,True,True,1.0000102170722285,,exact
+C_geometry,small_flat_unigram_alpha0.25,small unigram-flat,wiki_small_flat_unigram_a025,small1,results_geometry_strong_small_iso_v1,1,9.22920265197754,0.0,0.0,True,True,,,target_met_at_initialization
+C_geometry,small_flat_unigram_alpha0.25,small unigram-flat,wiki_small_flat_unigram_a025,small1,results_geometry_strong_small_iso_v1,2,9.233526992797852,0.0,0.0,True,True,,,target_met_at_initialization
+C_geometry,small_flat_unigram_alpha0.25,small unigram-flat,wiki_small_flat_unigram_a025,small1,results_geometry_strong_small_iso_v1,3,9.228486251831054,0.0,0.0,True,True,,,target_met_at_initialization
+C_geometry,small_isotropic_balanced,small block-balanced,wiki_small_isotropic_balanced,small1,results_geometry_intervention_v1,1,3.309909582138061,23117824.0,22633920.991017286,True,True,1.021379548385574,,exact
+C_geometry,small_isotropic_balanced,small block-balanced,wiki_small_isotropic_balanced,small1,results_geometry_intervention_v1,2,3.2301316261291504,23117824.0,23117824.0,True,False,,1.0,muon_not_reached
+C_geometry,small_isotropic_balanced,small block-balanced,wiki_small_isotropic_balanced,small1,results_geometry_intervention_v1,3,3.303211736679077,23117824.0,22968669.07377905,True,True,1.0064938427969787,,exact
+C_geometry,small_original,small original,wiki_small_original,small1,results_geometry_intervention_v1,1,6.038097858428955,23117824.0,23117824.0,True,False,,1.0,muon_not_reached
+C_geometry,small_original,small original,wiki_small_original,small1,results_geometry_intervention_v1,2,6.014902114868164,23117824.0,23117824.0,True,False,,1.0,muon_not_reached
+C_geometry,small_original,small original,wiki_small_original,small1,results_geometry_intervention_v1,3,6.005018806457519,23117824.0,23117824.0,True,False,,1.0,muon_not_reached

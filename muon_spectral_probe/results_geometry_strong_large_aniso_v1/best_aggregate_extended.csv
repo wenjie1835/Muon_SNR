@@ -1,0 +1,2 @@
+experiment,scale_axis,intervention,dataset,model_size,n,n_params,trained_tokens_per_param,unique_tokens,unique_tokens_per_param,data_erank_norm,data_slope,data_top10_energy,adamw_best_val_loss,muon_best_val_loss,muon_best_advantage_loss,muon_best_advantage_pct
+strong_geometry_intervention,intervention,large_sharp_unigram_alpha2.0,mixed_large_sharp_unigram_a2,medium2,3,5829504.0,20.001844410776627,1672868.0,0.2869657521463232,0.0187025126069784,-1.553968071937561,0.8083158135414124,2.9031335035959884,2.9027497609456376,0.00038374265035020133,0.013259546381464796

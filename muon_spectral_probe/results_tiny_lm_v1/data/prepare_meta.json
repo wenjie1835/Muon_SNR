@@ -1,0 +1,18 @@
+{
+  "wiki_small": {
+    "bytes": 2000000,
+    "docs": 737
+  },
+  "wiki_large": {
+    "bytes": 6000000,
+    "docs": 965
+  },
+  "mixed_large": {
+    "bytes": 6000000,
+    "docs": {
+      "wikipedia": 674,
+      "c4": 897,
+      "pile_uncopyrighted": 395
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "case": "small",
+  "root": "muon_spectral_probe",
+  "vocab_size": 8192,
+  "seeds": "1,2,3",
+  "target_d_per_n": 20.0,
+  "block_size": 128,
+  "adam_lr": 0.0003,
+  "muon_lr": 0.01,
+  "fallback_adam_lr": 0.0003,
+  "weight_decay": 0.1,
+  "dropout": 0.0,
+  "log_every": 500,
+  "eval_batches": 5,
+  "data_metric_chunks": 1024,
+  "variant_seed": 123
+}

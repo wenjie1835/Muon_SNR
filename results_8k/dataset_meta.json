@@ -1,0 +1,32 @@
+[
+  {
+    "requested_name": "wikipedia",
+    "used_name": "wikipedia",
+    "path": "wikimedia/wikipedia",
+    "config": "20231101.en",
+    "split": "train",
+    "chunks": 8000,
+    "docs_seen": 6775,
+    "seconds": 16.52106475830078
+  },
+  {
+    "requested_name": "c4",
+    "used_name": "c4",
+    "path": "allenai/c4",
+    "config": "en",
+    "split": "train",
+    "chunks": 8000,
+    "docs_seen": 7339,
+    "seconds": 5.140977621078491
+  },
+  {
+    "requested_name": "pile_uncopyrighted",
+    "used_name": "pile_uncopyrighted",
+    "path": "monology/pile-uncopyrighted",
+    "config": null,
+    "split": "train",
+    "chunks": 8000,
+    "docs_seen": 6297,
+    "seconds": 4.742309808731079
+  }
+]

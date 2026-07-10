@@ -1,0 +1,29 @@
+[
+  {
+    "dataset": "small_wiki_iso_minus_a2",
+    "data_erank": 17.290912628173828,
+    "data_erank_norm": 0.01693527214229107,
+    "data_svd_entropy": 0.41136831045150757,
+    "data_top1_energy": 0.27975571155548096,
+    "data_top10_energy": 0.8274373412132263,
+    "data_slope": -1.6181243658065796
+  },
+  {
+    "dataset": "small_wiki_original",
+    "data_erank": 406.9971923828125,
+    "data_erank_norm": 0.3978467285633087,
+    "data_svd_entropy": 0.8670096397399902,
+    "data_top1_energy": 0.05174531415104866,
+    "data_top10_energy": 0.21009773015975952,
+    "data_slope": -0.7276520729064941
+  },
+  {
+    "dataset": "small_wiki_iso_plus_a025",
+    "data_erank": 878.2733764648438,
+    "data_erank_norm": 0.857688844203949,
+    "data_svd_entropy": 0.9778527021408081,
+    "data_top1_energy": 0.0032209993805736303,
+    "data_top10_energy": 0.02806105650961399,
+    "data_slope": -0.13487957417964935
+  }
+]

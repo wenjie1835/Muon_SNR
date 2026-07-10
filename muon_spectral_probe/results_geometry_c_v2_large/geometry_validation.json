@@ -1,0 +1,29 @@
+[
+  {
+    "dataset": "large_mixed_iso_minus_a2",
+    "data_erank": 19.132671356201172,
+    "data_erank_norm": 0.018702512606978416,
+    "data_svd_entropy": 0.42585664987564087,
+    "data_top1_energy": 0.2617497146129608,
+    "data_top10_energy": 0.8083158135414124,
+    "data_slope": -1.553968071937561
+  },
+  {
+    "dataset": "large_mixed_original",
+    "data_erank": 412.0492858886719,
+    "data_erank_norm": 0.40239188075065613,
+    "data_svd_entropy": 0.8686673641204834,
+    "data_top1_energy": 0.05151466652750969,
+    "data_top10_energy": 0.21402184665203094,
+    "data_slope": -0.768433153629303
+  },
+  {
+    "dataset": "large_mixed_iso_plus_a025",
+    "data_erank": 932.3715209960938,
+    "data_erank_norm": 0.9105190634727478,
+    "data_svd_entropy": 0.9864761829376221,
+    "data_top1_energy": 0.002895360579714179,
+    "data_top10_energy": 0.023072993382811546,
+    "data_slope": -0.1213022992014885
+  }
+]

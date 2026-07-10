@@ -1,0 +1,13 @@
+result_set,dataset,model_size,condition,condition_label,optimizer,n,reached_n,tokens_seen,approx_train_flops_6N,seconds,target_loss,max_tokens_seen,max_approx_train_flops_6N,max_seconds
+C_natural_geometry,mixed_large_anisotropic_pc1,medium2,large_anisotropic_pc1,large PC1-biased,adamw,3,3,90575908.321554,3168075719184794.0,153.43513135207397,0.4451521138350169,,,
+C_natural_geometry,mixed_large_anisotropic_pc1,medium2,large_anisotropic_pc1,large PC1-biased,muon,3,0,,,,0.4451521138350169,116600832.0,4078350099283968.0,305.16494639714557
+C_natural_geometry,mixed_large_original,medium2,large_original,large original,adamw,3,3,2428216.005824276,84931769512899.83,3.8157408870404517,7.8012233734130865,,,
+C_natural_geometry,mixed_large_original,medium2,large_original,large original,muon,3,3,2293040.013046457,80203715569286.25,5.615663316775195,7.8012233734130865,,,
+C_natural_geometry,wiki_small_isotropic_balanced,small1,small_isotropic_balanced,small block-balanced,adamw,3,3,23117824.0,160305279664128.0,12.220405022303263,3.281084314982096,,,
+C_natural_geometry,wiki_small_isotropic_balanced,small1,small_isotropic_balanced,small block-balanced,muon,3,2,22801295.032398168,158110381706897.7,15.41485513580114,3.281084314982096,23117824.0,160305279664128.0,15.602962255477903
+C_natural_geometry,wiki_small_original,small1,small_original,small original,adamw,3,3,23117824.0,160305279664128.0,14.357810179392496,6.019339593251547,,,
+C_natural_geometry,wiki_small_original,small1,small_original,small original,muon,3,0,,,,6.019339593251547,23117824.0,160305279664128.0,17.243138551712036
+C_strong_large_aniso,mixed_large_sharp_unigram_a2,medium2,large_sharp_unigram_alpha2.0,large unigram-sharp,adamw,3,3,5712330.528023598,199800321974614.03,9.820448667400242,3.3391529242197677,,,
+C_strong_large_aniso,mixed_large_sharp_unigram_a2,medium2,large_sharp_unigram_alpha2.0,large unigram-sharp,muon,3,3,5712478.722018226,199805505359520.84,15.050803092088762,3.3391529242197677,,,
+C_strong_small_iso,wiki_small_flat_unigram_a025,small1,small_flat_unigram_alpha0.25,small unigram-flat,adamw,3,3,0.0,0.0,0.11374823252360024,9.230405298868815,,,
+C_strong_small_iso,wiki_small_flat_unigram_a025,small1,small_flat_unigram_alpha0.25,small unigram-flat,muon,3,3,0.0,0.0,0.036828120549519804,9.230405298868815,,,

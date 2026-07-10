@@ -1,0 +1,16 @@
+{
+  "outdir": "muon_spectral_probe/results_synthetic_smoke",
+  "alphas": "0.0,1.5",
+  "dim": 128,
+  "steps": 50,
+  "batch": 1024,
+  "val_batch": 2048,
+  "seeds": "1",
+  "adam_lrs": "0.003",
+  "muon_lrs": "0.02",
+  "noise_std": 0.01,
+  "weight_decay": 0.0,
+  "log_every": 25,
+  "loss_threshold": 0.02,
+  "device": "cuda"
+}

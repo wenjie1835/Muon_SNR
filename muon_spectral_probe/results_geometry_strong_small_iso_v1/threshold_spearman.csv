@@ -1,0 +1,11 @@
+predictor,spearman_rho,p_value
+adam_final_grad_svd_entropy,1.0,0.0
+init_activation_top10_energy,0.5,0.6666666666666666
+adam_final_weight_svd_entropy,0.5,0.6666666666666666
+init_activation_erank_norm,-0.5,0.6666666666666666
+init_activation_svd_entropy,-0.5,0.6666666666666666
+init_activation_slope,-0.5,0.6666666666666666
+adam_final_activation_svd_entropy,-0.5,0.6666666666666666
+adam_final_activation_erank_norm,-0.5,0.6666666666666666
+adam_final_activation_top10_energy,-0.5,0.6666666666666666
+adam_final_activation_slope,-0.5,0.6666666666666666

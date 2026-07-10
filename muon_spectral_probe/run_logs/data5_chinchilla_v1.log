@@ -1,0 +1,162 @@
+nohup: ignoring input
+{"device": "cuda", "mode": "data5", "target_d_per_n": 20.0}
+
+
+
+Computing data metrics for data_128k
+Computing data metrics for data_256k
+Computing data metrics for data_512k
+Computing data metrics for data_1m
+Computing data metrics for data_full
+RUN dataset=data_128k size=small1 opt=adamw seed=1 steps=1411
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 0, "val_loss": 9.025109100341798, "activation_erank_norm": 0.5499365925788879, "activation_slope": -1.9459795951843262}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 500, "val_loss": 6.517655372619629, "activation_erank_norm": 0.35067233443260193, "activation_slope": -2.5532617568969727}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 1000, "val_loss": 6.741552829742432, "activation_erank_norm": 0.5371368527412415, "activation_slope": -2.070939302444458}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 1411, "val_loss": 7.267577075958252, "activation_erank_norm": 0.5855863094329834, "activation_slope": -1.888062834739685}
+RUN dataset=data_128k size=small1 opt=muon seed=1 steps=1411
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 0, "val_loss": 9.025109100341798, "activation_erank_norm": 0.5499365925788879, "activation_slope": -1.9459795951843262}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 500, "val_loss": 6.682260894775391, "activation_erank_norm": 0.36593350768089294, "activation_slope": -2.056267738342285}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 1000, "val_loss": 7.383129596710205, "activation_erank_norm": 0.5631897449493408, "activation_slope": -1.7042182683944702}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 1411, "val_loss": 8.014671325683594, "activation_erank_norm": 0.6538434028625488, "activation_slope": -1.5390665531158447}
+RUN dataset=data_128k size=small1 opt=adamw seed=2 steps=1411
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 0, "val_loss": 9.014604187011718, "activation_erank_norm": 0.5395994186401367, "activation_slope": -1.9717752933502197}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 500, "val_loss": 6.519118976593018, "activation_erank_norm": 0.3673190772533417, "activation_slope": -2.5221664905548096}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 1000, "val_loss": 6.701144790649414, "activation_erank_norm": 0.5432211756706238, "activation_slope": -2.049907684326172}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 1411, "val_loss": 7.263838863372802, "activation_erank_norm": 0.6035754084587097, "activation_slope": -1.857347011566162}
+RUN dataset=data_128k size=small1 opt=muon seed=2 steps=1411
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 0, "val_loss": 9.014604187011718, "activation_erank_norm": 0.5395994186401367, "activation_slope": -1.9717752933502197}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 500, "val_loss": 6.660229110717774, "activation_erank_norm": 0.3766216039657593, "activation_slope": -2.0487937927246094}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 1000, "val_loss": 7.281184482574463, "activation_erank_norm": 0.5725674033164978, "activation_slope": -1.683388352394104}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 1411, "val_loss": 7.840175342559815, "activation_erank_norm": 0.6564937233924866, "activation_slope": -1.53281569480896}
+RUN dataset=data_128k size=small1 opt=adamw seed=3 steps=1411
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 0, "val_loss": 9.025405120849609, "activation_erank_norm": 0.5435150861740112, "activation_slope": -1.965840458869934}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 500, "val_loss": 6.497101211547852, "activation_erank_norm": 0.3516177833080292, "activation_slope": -2.551130533218384}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 1000, "val_loss": 6.735140705108643, "activation_erank_norm": 0.538586437702179, "activation_slope": -2.1000349521636963}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 1411, "val_loss": 7.3918657302856445, "activation_erank_norm": 0.5871169567108154, "activation_slope": -1.9124199151992798}
+RUN dataset=data_128k size=small1 opt=muon seed=3 steps=1411
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 0, "val_loss": 9.025405120849609, "activation_erank_norm": 0.5435150861740112, "activation_slope": -1.965840458869934}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 500, "val_loss": 6.647175884246826, "activation_erank_norm": 0.37706488370895386, "activation_slope": -2.039083957672119}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 1000, "val_loss": 7.268184757232666, "activation_erank_norm": 0.5774927735328674, "activation_slope": -1.6931214332580566}
+{"dataset": "data_128k", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 1411, "val_loss": 7.964125633239746, "activation_erank_norm": 0.6487933397293091, "activation_slope": -1.5574196577072144}
+RUN dataset=data_256k size=small1 opt=adamw seed=1 steps=1411
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 0, "val_loss": 9.02777099609375, "activation_erank_norm": 0.5473533868789673, "activation_slope": -1.9508700370788574}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 500, "val_loss": 6.335131072998047, "activation_erank_norm": 0.29324212670326233, "activation_slope": -2.6418840885162354}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 1000, "val_loss": 6.0397919654846195, "activation_erank_norm": 0.48006123304367065, "activation_slope": -2.205594778060913}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 1411, "val_loss": 6.132589530944824, "activation_erank_norm": 0.5586977601051331, "activation_slope": -1.9733281135559082}
+RUN dataset=data_256k size=small1 opt=muon seed=1 steps=1411
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 0, "val_loss": 9.02777099609375, "activation_erank_norm": 0.5473533868789673, "activation_slope": -1.9508700370788574}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 500, "val_loss": 6.321055507659912, "activation_erank_norm": 0.3172418773174286, "activation_slope": -2.1935954093933105}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 1000, "val_loss": 6.282293701171875, "activation_erank_norm": 0.525251567363739, "activation_slope": -1.7488880157470703}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 1411, "val_loss": 6.589185333251953, "activation_erank_norm": 0.6171197295188904, "activation_slope": -1.5622678995132446}
+RUN dataset=data_256k size=small1 opt=adamw seed=2 steps=1411
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 0, "val_loss": 9.017247009277344, "activation_erank_norm": 0.5395705699920654, "activation_slope": -1.9710413217544556}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 500, "val_loss": 6.3572242736816404, "activation_erank_norm": 0.3102905750274658, "activation_slope": -2.6335628032684326}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 1000, "val_loss": 6.065513038635254, "activation_erank_norm": 0.48926877975463867, "activation_slope": -2.211092233657837}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 1411, "val_loss": 6.084412002563477, "activation_erank_norm": 0.5640172362327576, "activation_slope": -1.9783445596694946}
+RUN dataset=data_256k size=small1 opt=muon seed=2 steps=1411
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 0, "val_loss": 9.017247009277344, "activation_erank_norm": 0.5395705699920654, "activation_slope": -1.9710413217544556}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 500, "val_loss": 6.344504070281983, "activation_erank_norm": 0.323983758687973, "activation_slope": -2.189253807067871}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 1000, "val_loss": 6.287536907196045, "activation_erank_norm": 0.534044623374939, "activation_slope": -1.7371662855148315}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 1411, "val_loss": 6.491278839111328, "activation_erank_norm": 0.6306005120277405, "activation_slope": -1.5437616109848022}
+RUN dataset=data_256k size=small1 opt=adamw seed=3 steps=1411
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 0, "val_loss": 9.027449798583984, "activation_erank_norm": 0.5417155623435974, "activation_slope": -1.9734636545181274}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 500, "val_loss": 6.3521710395812985, "activation_erank_norm": 0.2974165380001068, "activation_slope": -2.6749274730682373}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 1000, "val_loss": 6.031864738464355, "activation_erank_norm": 0.4786348044872284, "activation_slope": -2.2253496646881104}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 1411, "val_loss": 6.059773635864258, "activation_erank_norm": 0.5580757260322571, "activation_slope": -1.9829988479614258}
+RUN dataset=data_256k size=small1 opt=muon seed=3 steps=1411
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 0, "val_loss": 9.027449798583984, "activation_erank_norm": 0.5417155623435974, "activation_slope": -1.9734636545181274}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 500, "val_loss": 6.333273220062256, "activation_erank_norm": 0.32540374994277954, "activation_slope": -2.179759979248047}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 1000, "val_loss": 6.240654563903808, "activation_erank_norm": 0.5298624634742737, "activation_slope": -1.7371653318405151}
+{"dataset": "data_256k", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 1411, "val_loss": 6.4506441116333, "activation_erank_norm": 0.6268185377120972, "activation_slope": -1.5427180528640747}
+RUN dataset=data_512k size=small1 opt=adamw seed=1 steps=1411
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 0, "val_loss": 9.025187683105468, "activation_erank_norm": 0.5522575974464417, "activation_slope": -1.939174771308899}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 500, "val_loss": 6.560318946838379, "activation_erank_norm": 0.2616197168827057, "activation_slope": -2.7123687267303467}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 1000, "val_loss": 6.211738872528076, "activation_erank_norm": 0.44154131412506104, "activation_slope": -2.3002963066101074}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 1411, "val_loss": 6.159910583496094, "activation_erank_norm": 0.5322221517562866, "activation_slope": -2.041656494140625}
+RUN dataset=data_512k size=small1 opt=muon seed=1 steps=1411
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 0, "val_loss": 9.025187683105468, "activation_erank_norm": 0.5522575974464417, "activation_slope": -1.939174771308899}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 500, "val_loss": 6.513901615142823, "activation_erank_norm": 0.3041556179523468, "activation_slope": -2.2272231578826904}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 1000, "val_loss": 6.23986406326294, "activation_erank_norm": 0.5309747457504272, "activation_slope": -1.7497354745864868}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 1411, "val_loss": 6.238494873046875, "activation_erank_norm": 0.6304515600204468, "activation_slope": -1.5305386781692505}
+RUN dataset=data_512k size=small1 opt=adamw seed=2 steps=1411
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 0, "val_loss": 9.019341278076173, "activation_erank_norm": 0.541538655757904, "activation_slope": -1.9648752212524414}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 500, "val_loss": 6.605555438995362, "activation_erank_norm": 0.2620753347873688, "activation_slope": -2.6937828063964844}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 1000, "val_loss": 6.262011909484864, "activation_erank_norm": 0.44403699040412903, "activation_slope": -2.2854082584381104}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 1411, "val_loss": 6.1751219749450685, "activation_erank_norm": 0.5352147221565247, "activation_slope": -2.0203468799591064}
+RUN dataset=data_512k size=small1 opt=muon seed=2 steps=1411
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 0, "val_loss": 9.019341278076173, "activation_erank_norm": 0.541538655757904, "activation_slope": -1.9648752212524414}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 500, "val_loss": 6.531164455413818, "activation_erank_norm": 0.2935646176338196, "activation_slope": -2.22040057182312}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 1000, "val_loss": 6.259833908081054, "activation_erank_norm": 0.5365429520606995, "activation_slope": -1.7357146739959717}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 1411, "val_loss": 6.258683109283448, "activation_erank_norm": 0.6486318707466125, "activation_slope": -1.5101269483566284}
+RUN dataset=data_512k size=small1 opt=adamw seed=3 steps=1411
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 0, "val_loss": 9.026655578613282, "activation_erank_norm": 0.5462127327919006, "activation_slope": -1.9544733762741089}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 500, "val_loss": 6.574548435211182, "activation_erank_norm": 0.250398725271225, "activation_slope": -2.7109334468841553}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 1000, "val_loss": 6.218263912200928, "activation_erank_norm": 0.4413233697414398, "activation_slope": -2.310685873031616}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 1411, "val_loss": 6.121493244171143, "activation_erank_norm": 0.5333144664764404, "activation_slope": -2.058464527130127}
+RUN dataset=data_512k size=small1 opt=muon seed=3 steps=1411
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 0, "val_loss": 9.026655578613282, "activation_erank_norm": 0.5462127327919006, "activation_slope": -1.9544733762741089}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 500, "val_loss": 6.523375225067139, "activation_erank_norm": 0.29267504811286926, "activation_slope": -2.2514030933380127}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 1000, "val_loss": 6.239676380157471, "activation_erank_norm": 0.5178052186965942, "activation_slope": -1.7737058401107788}
+{"dataset": "data_512k", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 1411, "val_loss": 6.251255035400391, "activation_erank_norm": 0.6294223070144653, "activation_slope": -1.5399143695831299}
+RUN dataset=data_1m size=small1 opt=adamw seed=1 steps=1411
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 0, "val_loss": 9.026022338867188, "activation_erank_norm": 0.5500962734222412, "activation_slope": -1.9461373090744019}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 500, "val_loss": 6.380343723297119, "activation_erank_norm": 0.21770593523979187, "activation_slope": -2.8172972202301025}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 1000, "val_loss": 6.009613800048828, "activation_erank_norm": 0.3857606053352356, "activation_slope": -2.465639352798462}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 1411, "val_loss": 5.877816772460937, "activation_erank_norm": 0.47855496406555176, "activation_slope": -2.195812225341797}
+RUN dataset=data_1m size=small1 opt=muon seed=1 steps=1411
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 0, "val_loss": 9.026022338867188, "activation_erank_norm": 0.5500962734222412, "activation_slope": -1.9461373090744019}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 500, "val_loss": 6.335043239593506, "activation_erank_norm": 0.2499421387910843, "activation_slope": -2.4358761310577393}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 1000, "val_loss": 5.936506462097168, "activation_erank_norm": 0.4474465250968933, "activation_slope": -1.928024411201477}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 1411, "val_loss": 5.821286392211914, "activation_erank_norm": 0.5662544369697571, "activation_slope": -1.6736321449279785}
+RUN dataset=data_1m size=small1 opt=adamw seed=2 steps=1411
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 0, "val_loss": 9.018536376953126, "activation_erank_norm": 0.538754403591156, "activation_slope": -1.9689003229141235}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 500, "val_loss": 6.371471214294433, "activation_erank_norm": 0.21955807507038116, "activation_slope": -2.8004543781280518}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 1000, "val_loss": 5.984243774414063, "activation_erank_norm": 0.39254218339920044, "activation_slope": -2.4322423934936523}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 1411, "val_loss": 5.831509971618653, "activation_erank_norm": 0.48099079728126526, "activation_slope": -2.175539493560791}
+RUN dataset=data_1m size=small1 opt=muon seed=2 steps=1411
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 0, "val_loss": 9.018536376953126, "activation_erank_norm": 0.538754403591156, "activation_slope": -1.9689003229141235}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 500, "val_loss": 6.330896472930908, "activation_erank_norm": 0.23820124566555023, "activation_slope": -2.4550600051879883}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 1000, "val_loss": 5.920739650726318, "activation_erank_norm": 0.4528321921825409, "activation_slope": -1.9213122129440308}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 1411, "val_loss": 5.776482582092285, "activation_erank_norm": 0.5548959374427795, "activation_slope": -1.684607982635498}
+RUN dataset=data_1m size=small1 opt=adamw seed=3 steps=1411
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 0, "val_loss": 9.025847625732421, "activation_erank_norm": 0.5437110662460327, "activation_slope": -1.9674674272537231}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 500, "val_loss": 6.378295421600342, "activation_erank_norm": 0.20975923538208008, "activation_slope": -2.8294196128845215}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 1000, "val_loss": 5.9927170753479, "activation_erank_norm": 0.3856091797351837, "activation_slope": -2.4574363231658936}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 1411, "val_loss": 5.838425064086914, "activation_erank_norm": 0.48001301288604736, "activation_slope": -2.205106258392334}
+RUN dataset=data_1m size=small1 opt=muon seed=3 steps=1411
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 0, "val_loss": 9.025847625732421, "activation_erank_norm": 0.5437110662460327, "activation_slope": -1.9674674272537231}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 500, "val_loss": 6.3320762634277346, "activation_erank_norm": 0.25155165791511536, "activation_slope": -2.4472298622131348}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 1000, "val_loss": 5.931188297271729, "activation_erank_norm": 0.4505578279495239, "activation_slope": -1.9174612760543823}
+{"dataset": "data_1m", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 1411, "val_loss": 5.777871417999267, "activation_erank_norm": 0.5520831346511841, "activation_slope": -1.6916266679763794}
+RUN dataset=data_full size=small1 opt=adamw seed=1 steps=1411
+{"dataset": "data_full", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 0, "val_loss": 9.027230072021485, "activation_erank_norm": 0.550686240196228, "activation_slope": -1.9398044347763062}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 500, "val_loss": 6.410189533233643, "activation_erank_norm": 0.20480120182037354, "activation_slope": -2.826792001724243}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 1000, "val_loss": 5.999928092956543, "activation_erank_norm": 0.37245839834213257, "activation_slope": -2.478623151779175}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "adamw", "seed": 1, "step": 1411, "val_loss": 5.816090488433838, "activation_erank_norm": 0.46838393807411194, "activation_slope": -2.194262981414795}
+RUN dataset=data_full size=small1 opt=muon seed=1 steps=1411
+{"dataset": "data_full", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 0, "val_loss": 9.027230072021485, "activation_erank_norm": 0.550686240196228, "activation_slope": -1.9398044347763062}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 500, "val_loss": 6.348421382904053, "activation_erank_norm": 0.23970937728881836, "activation_slope": -2.4888174533843994}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 1000, "val_loss": 5.903239440917969, "activation_erank_norm": 0.4507615566253662, "activation_slope": -1.9566222429275513}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "muon", "seed": 1, "step": 1411, "val_loss": 5.7219513893127445, "activation_erank_norm": 0.5461472272872925, "activation_slope": -1.7092212438583374}
+RUN dataset=data_full size=small1 opt=adamw seed=2 steps=1411
+{"dataset": "data_full", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 0, "val_loss": 9.020528411865234, "activation_erank_norm": 0.5414609313011169, "activation_slope": -1.9625881910324097}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 500, "val_loss": 6.425609588623047, "activation_erank_norm": 0.20231354236602783, "activation_slope": -2.83345365524292}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 1000, "val_loss": 6.025536251068115, "activation_erank_norm": 0.37518393993377686, "activation_slope": -2.472733974456787}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "adamw", "seed": 2, "step": 1411, "val_loss": 5.804643344879151, "activation_erank_norm": 0.4645662307739258, "activation_slope": -2.221243143081665}
+RUN dataset=data_full size=small1 opt=muon seed=2 steps=1411
+{"dataset": "data_full", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 0, "val_loss": 9.020528411865234, "activation_erank_norm": 0.5414609313011169, "activation_slope": -1.9625881910324097}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 500, "val_loss": 6.360022926330567, "activation_erank_norm": 0.22812527418136597, "activation_slope": -2.5066449642181396}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 1000, "val_loss": 5.9345598220825195, "activation_erank_norm": 0.4408016502857208, "activation_slope": -1.9584720134735107}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "muon", "seed": 2, "step": 1411, "val_loss": 5.717861175537109, "activation_erank_norm": 0.5406551957130432, "activation_slope": -1.711363434791565}
+RUN dataset=data_full size=small1 opt=adamw seed=3 steps=1411
+{"dataset": "data_full", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 0, "val_loss": 9.027088165283203, "activation_erank_norm": 0.5457803010940552, "activation_slope": -1.960170865058899}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 500, "val_loss": 6.405265235900879, "activation_erank_norm": 0.2016795128583908, "activation_slope": -2.8544702529907227}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 1000, "val_loss": 5.925633239746094, "activation_erank_norm": 0.3660327196121216, "activation_slope": -2.4867093563079834}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "adamw", "seed": 3, "step": 1411, "val_loss": 5.76657190322876, "activation_erank_norm": 0.4778646230697632, "activation_slope": -2.198310136795044}
+RUN dataset=data_full size=small1 opt=muon seed=3 steps=1411
+{"dataset": "data_full", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 0, "val_loss": 9.027088165283203, "activation_erank_norm": 0.5457803010940552, "activation_slope": -1.960170865058899}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 500, "val_loss": 6.339411449432373, "activation_erank_norm": 0.24309706687927246, "activation_slope": -2.495522975921631}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 1000, "val_loss": 5.830890274047851, "activation_erank_norm": 0.43604496121406555, "activation_slope": -1.9768449068069458}
+{"dataset": "data_full", "model_size": "small1", "optimizer": "muon", "seed": 3, "step": 1411, "val_loss": 5.687842655181885, "activation_erank_norm": 0.5609052777290344, "activation_slope": -1.6765497922897339}
+WROTE_OUTPUTS
+/workspace/isotropy_rawdata/muon_spectral_probe/results_data5_chinchilla_v1
